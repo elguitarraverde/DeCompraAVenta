@@ -1,0 +1,10 @@
+{
+  "dcv-create-sales-doc": "Crear documento de venta",
+  "dcv-target-doc": "Documento de venta",
+  "dcv-customer": "Cliente",
+  "dcv-select-customer": "Selecciona un cliente",
+  "dcv-select-target": "Selecciona un documento de venta",
+  "dcv-invalid-target": "Documento de destino no válido",
+  "dcv-create-error": "No se pudo crear el documento",
+  "dcv-no-doc": "Documento origen no encontrado"
+}

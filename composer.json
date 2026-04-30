@@ -1,0 +1,36 @@
+{
+  "name": "facturascripts/de-compra-a-venta",
+  "description": "Plugin DeCompraAVenta",
+  "license": "LGPL-3.0-or-later",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^1.12",
+    "phpstan/phpstan-strict-rules": "^1.6",
+    "friendsofphp/php-cs-fixer": "^3.64",
+    "rector/rector": "^1.2"
+  },
+  "scripts": {
+    "phpstan": "phpstan analyse -c phpstan.neon",
+    "phpstan-strict": "phpstan analyse -c phpstan.neon",
+    "phpstan-baseline": "phpstan analyse -c phpstan.neon --generate-baseline=phpstan-baseline.neon",
+    "csfix": "php-cs-fixer fix --config=.php-cs-fixer.dist.php --allow-risky=yes",
+    "csfix-check": "php-cs-fixer fix --config=.php-cs-fixer.dist.php --allow-risky=yes --dry-run --diff",
+    "rector": "rector process -c rector.php",
+    "rector-dry": "rector process -c rector.php --dry-run",
+    "test": "cd ../.. && php vendor/bin/phpunit -c phpunit-plugins.xml Plugins/DeCompraAVenta/Test",
+    "qa": [
+      "@phpstan",
+      "@csfix-check",
+      "@rector-dry",
+      "@test"
+    ]
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

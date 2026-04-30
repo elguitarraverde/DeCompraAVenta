@@ -1,0 +1,17 @@
+parameters:
+  level: 5
+  treatPhpDocTypesAsCertain: false
+  paths:
+    - .
+  tmpDir: var/phpstan
+  bootstrapFiles:
+    - ../../vendor/autoload.php
+  excludePaths:
+    analyse:
+      - vendor/*
+      - node_modules/*
+      - releases/*
+      - Releases/*
+      - var/*
+includes:
+  - vendor/phpstan/phpstan-strict-rules/rules.neon

@@ -1,0 +1,401 @@
+parameters:
+	ignoreErrors:
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditAlbaranProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditAlbaranProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditAlbaranProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditAlbaranProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditFacturaProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditFacturaProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditFacturaProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditFacturaProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPedidoProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPedidoProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPedidoProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPedidoProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPresupuestoProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPresupuestoProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPresupuestoProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\EditPresupuestoProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/EditPresupuestoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListAlbaranProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListAlbaranProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListAlbaranProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListAlbaranProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/ListAlbaranProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListFacturaProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListFacturaProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListFacturaProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListFacturaProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/ListFacturaProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPedidoProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPedidoProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPedidoProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPedidoProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/ListPedidoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$cifnif\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$codcliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:\\$nombrecliente\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Access to an undefined property FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPresupuestoProveedor\\:\\:\\$request\\.$#"
+			count: 3
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass\\:\\:getLines\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPresupuestoProveedor\\:\\:addButton\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPresupuestoProveedor\\:\\:addModal\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Call to an undefined method FacturaScripts\\\\Plugins\\\\DeCompraAVenta\\\\Extension\\\\Controller\\\\ListPresupuestoProveedor\\:\\:redirect\\(\\)\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Parameter \\#1 \\$prototype of method FacturaScripts\\\\Core\\\\Lib\\\\BusinessDocumentGenerator\\:\\:generate\\(\\) expects FacturaScripts\\\\Core\\\\Model\\\\Base\\\\BusinessDocument, FacturaScripts\\\\Dinamic\\\\Model\\\\Base\\\\ModelClass given\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php
+
+		-
+			message: "#^Property FacturaScripts\\\\Core\\\\Model\\\\Cliente\\:\\:\\$razonsocial \\(string\\) on left side of \\?\\? is not nullable\\.$#"
+			count: 1
+			path: Extension/Controller/ListPresupuestoProveedor.php

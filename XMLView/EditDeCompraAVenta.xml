@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <group name="dcv" numcolumns="12">
+            <column name="sourceModel" order="100" display="none">
+                <widget type="text" fieldname="sourceModel"/>
+            </column>
+            <column name="sourceCode" order="110" display="none">
+                <widget type="text" fieldname="sourceCode"/>
+            </column>
+            <column name="customer" order="120">
+                <widget type="select" fieldname="codcliente" required="true" icon="fa-solid fa-user" title="dcv-customer">
+                    <values source="clientes" fieldcode="codcliente" fieldtitle="nombre"/>
+                </widget>
+            </column>
+            <column name="document" order="130">
+                <widget type="select" fieldname="targetModel" required="true" icon="fa-solid fa-file" title="dcv-target-doc"/>
+            </column>
+        </group>
+    </columns>
+</view>
