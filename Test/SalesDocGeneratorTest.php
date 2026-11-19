@@ -39,7 +39,7 @@ final class SalesDocGeneratorTest extends TestCase
         self::assertTrue($loadedCustomer->loadFromCode($customer->codcliente));
 
         $generator = new SalesDocGenerator();
-        $result = $generator->generate('FacturaProveedor', $sourceCode, 'FacturaCliente', $loadedCustomer);
+        $result = $generator->generate('FacturaProveedor', (string)$sourceCode, 'FacturaCliente', $loadedCustomer);
 
         self::assertInstanceOf(SalesDocument::class, $result);
         self::assertInstanceOf(FacturaCliente::class, $result);
@@ -112,7 +112,7 @@ final class SalesDocGeneratorTest extends TestCase
         $generator = new SalesDocGenerator();
         $result = $generator->generate(
             'FacturaProveedor',
-            $source->primaryColumnValue(),
+            (string)$source->id(),
             'FacturaCliente',
             $loadedCustomer
         );

@@ -1,0 +1,25 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^PHPDoc tag @var with type FacturaScripts\\Core\\Lib\\ExtendedController\\EditController is not subtype of native type \$this\(FacturaScripts\\Plugins\\DeCompraAVenta\\Extension\\Controller\\EditAlbaranProveedor\)\.$#'
+			identifier: varTag.nativeType
+			count: 1
+			path: ../Extension/Controller/EditAlbaranProveedor.php
+
+		-
+			message: '#^PHPDoc tag @var with type FacturaScripts\\Core\\Lib\\ExtendedController\\EditController is not subtype of native type \$this\(FacturaScripts\\Plugins\\DeCompraAVenta\\Extension\\Controller\\EditFacturaProveedor\)\.$#'
+			identifier: varTag.nativeType
+			count: 1
+			path: ../Extension/Controller/EditFacturaProveedor.php
+
+		-
+			message: '#^PHPDoc tag @var with type FacturaScripts\\Core\\Lib\\ExtendedController\\EditController is not subtype of native type \$this\(FacturaScripts\\Plugins\\DeCompraAVenta\\Extension\\Controller\\EditPedidoProveedor\)\.$#'
+			identifier: varTag.nativeType
+			count: 1
+			path: ../Extension/Controller/EditPedidoProveedor.php
+
+		-
+			message: '#^PHPDoc tag @var with type FacturaScripts\\Core\\Lib\\ExtendedController\\EditController is not subtype of native type \$this\(FacturaScripts\\Plugins\\DeCompraAVenta\\Extension\\Controller\\EditPresupuestoProveedor\)\.$#'
+			identifier: varTag.nativeType
+			count: 1
+			path: ../Extension/Controller/EditPresupuestoProveedor.php

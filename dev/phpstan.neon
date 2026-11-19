@@ -1,0 +1,23 @@
+parameters:
+  level: 5
+  reportUnmatchedIgnoredErrors: false
+  scanDirectories:
+    - ../../../Core
+    - ../../../Dinamic
+  phpVersion: 80400
+  treatPhpDocTypesAsCertain: false
+  paths:
+    - ..
+  tmpDir: ../var/phpstan
+  bootstrapFiles:
+    - ../../../vendor/autoload.php
+  excludePaths:
+    analyse:
+      - ../vendor/*
+      - ../node_modules/*
+      - ../releases/*
+      - ../Releases/*
+      - ../var/*
+includes:
+  - phpstan-baseline.neon
+  - ../vendor/phpstan/phpstan-strict-rules/rules.neon

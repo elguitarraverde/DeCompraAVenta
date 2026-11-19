@@ -1,20 +1,18 @@
 <?php
 
-declare(strict_types=1);
+$raiz = dirname(__DIR__);
 
 $finder = PhpCsFixer\Finder::create()
-    ->in(__DIR__)
-    ->exclude(['vendor', 'node_modules', 'releases', 'Releases', 'var'])
+    ->in($raiz)
+    ->exclude(['vendor', 'node_modules', 'cache', 'tmp', 'var', 'Releases', 'releases', 'dev'])
     ->name('*.php');
 
 return (new PhpCsFixer\Config())
-    ->setRiskyAllowed(true)
+    ->setCacheFile(__DIR__ . '/.php-cs-fixer.cache')
     ->setRules([
         '@PSR12' => true,
         'array_syntax' => ['syntax' => 'short'],
-        'declare_strict_types' => true,
-        'ordered_imports' => true,
         'no_unused_imports' => true,
-        'single_quote' => true,
+        'ordered_imports' => ['sort_algorithm' => 'alpha'],
     ])
     ->setFinder($finder);

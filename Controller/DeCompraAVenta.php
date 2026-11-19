@@ -14,8 +14,8 @@ use FacturaScripts\Plugins\DeCompraAVenta\Lib\SalesDocGenerator;
 
 class DeCompraAVenta extends PanelController
 {
-    private const SOURCES = ['PresupuestoProveedor', 'PedidoProveedor', 'AlbaranProveedor', 'FacturaProveedor'];
-    private const TARGETS = ['PresupuestoCliente', 'PedidoCliente', 'AlbaranCliente', 'FacturaCliente'];
+    private const array SOURCES = ['PresupuestoProveedor', 'PedidoProveedor', 'AlbaranProveedor', 'FacturaProveedor'];
+    private const array TARGETS = ['PresupuestoCliente', 'PedidoCliente', 'AlbaranCliente', 'FacturaCliente'];
 
     public function getPageData(): array
     {
